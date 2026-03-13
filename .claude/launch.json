@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ImpactOS Dev",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": ["-c", ". /Users/akshay/.nvm/nvm.sh && npm run dev"],
+      "port": 3000
+    }
+  ]
+}
